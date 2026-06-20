@@ -69,7 +69,7 @@ router.put('/:id', auth, async (req, res) => {
             { $set: req.body },
             { new: true }
         );
-        res.json({ msg: 'Task updated', task });
+        res.json( task);
 
     } catch (err) {
         console.error(err.message);
